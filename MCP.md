@@ -146,7 +146,7 @@ its end, where the reason is).
 
 ## Licence
 
-Code: AGPL-3.0-or-later or commercial
+Code: AGPL-3.0-or-later
 ([LICENSING.md](https://github.com/maschinenlesbar-org/dwd-cli/blob/main/LICENSING.md)).
 Data: the Deutscher Wetterdienst's, under the GeoNutzV: free reuse, also commercial, with the
 source named ([DATA_LICENSE.md](https://github.com/maschinenlesbar-org/dwd-cli/blob/main/DATA_LICENSE.md)).
