@@ -570,7 +570,7 @@ GitHub Actions workflows under `.github/workflows/`:
   don't chain its install into an npm script (the `tools/docs/` rule).
 - **publish.yml** — manual dispatch from the release tag (`gh workflow run publish.yml --ref vX.Y.Z`; the version is the tag's): both release tarballs to npm via OIDC **Trusted Publishing** (no stored `NPM_TOKEN`) with provenance, and both image archives to ghcr.io (see [Container image](#container-image)).
 - **docs.yml** — build the project website (`site/`, English and German) with the TypeDoc API docs
-  under `/api/`, and deploy both to GitHub Pages on each `v*` tag.
+  under `/api/`, and deploy both to GitHub Pages on each `v*` tag, and when `site/` changes on `main`.
   TypeDoc runs from the isolated, lockfile-pinned `tools/docs/` toolchain because it
   needs the TypeScript 6 compiler API, which TypeScript 7 no longer ships; locally,
   run `npm ci --prefix tools/docs` once before `npm run docs`.
