@@ -1,0 +1,16 @@
+{
+  "repo": "dwd-cli",
+  "bin": "dwd",
+  "example": "dwd warnings nowcast",
+  "documents": "dwd.de",
+  "de": {
+    "title": "Wetterwarnungen und Vorhersagen",
+    "by": "Deutscher Wetterdienst",
+    "text": "`dwd` ruft amtliche Warnungen, Vorhersagen für einzelne Stationen und Wettermeldungen von Nutzern ab. Die Daten kommen aus der Schnittstelle der Warnwetter-App."
+  },
+  "en": {
+    "title": "Weather warnings and forecasts",
+    "by": "German Weather Service",
+    "text": "`dwd` returns official warnings, forecasts for single stations and weather reports by users. The data comes from the interface of the Warnwetter app."
+  }
+}
