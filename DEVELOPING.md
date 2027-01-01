@@ -161,6 +161,7 @@ packages/client/     # @maschinenlesbar.org/dwd-client — private, shipped insi
 tools/pack/          # prepack/postpack: ship the client (dist/node_modules) and commander in the tarball
 tools/bump.mjs       # version bump + commit + tag (npm run bump)
 tsconfig.docs.json   # TypeDoc only: the package entry, with the client read from its sources
+typedoc.json         # TypeDoc only: the link from the API reference back to the tool's page
 ```
 
 - **The client is its own package** so a later MCP app can share it with the CLI. It is
